@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colorful Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color:white;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd369;
+}
+
+/* Section */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    color:#333;
+    width:80%;
+    margin:20px auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Button */
+button{
+    background:#ff4b5c;
+    border:none;
+    padding:12px 25px;
+    color:white;
+    font-size:16px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1e38;
+    transform:scale(1.1);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Krishna Jaiswal</h1>
+    <p>Web Developer | Designer | Programmer</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>Hello! I create beautiful and responsive websites using HTML, CSS and JavaScript.</p>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="card">
+        <h2>My Projects</h2>
+        <p>✔ Portfolio Website<br>
+           ✔ Landing Page Design<br>
+           ✔ Responsive Blog Website</p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+        <p>Email: krishnajais0001@gmail.com</p>
+        <button>Hire Me</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Krishna Jaiswal | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
